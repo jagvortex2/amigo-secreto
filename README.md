@@ -71,8 +71,6 @@ amigo-secreto/
 
 ## 📸 Vista previa
 
-*(Aquí puedes insertar una captura de pantalla o un GIF de tu app en acción)*  
-Ejemplo:  
 ![Vista previa de la app](assets/captura.jpg)
 
 ---
