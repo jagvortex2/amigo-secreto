@@ -6,17 +6,17 @@ Este proyecto forma parte de un **challenge de programación**, en donde se apli
 
 ---
 
-## 📌 Características
+##  Características
 
-- ➕ **Agregar nombres** a la lista.  
-- ⚠️ **Validación de entradas vacías** (no se permiten nombres en blanco).  
-- 👀 **Visualización dinámica** de los nombres agregados en pantalla.  
-- 🎲 **Sorteo aleatorio** de un amigo secreto.  
-- 🎨 **Interfaz amigable**, con diseño responsive y estilos en CSS.  
+-  **Agregar nombres** a la lista.  
+-  **Validación de entradas vacías** (no se permiten nombres en blanco).  
+-  **Visualización dinámica** de los nombres agregados en pantalla.  
+-  **Sorteo aleatorio** de un amigo secreto.  
+-  **Interfaz amigable**, con diseño responsive y estilos en CSS.  
 
 ---
 
-## 🚀 Instalación y uso
+##  Instalación y uso
 
 1. **Clona este repositorio** en tu computadora:
    ```bash
@@ -29,7 +29,7 @@ Este proyecto forma parte de un **challenge de programación**, en donde se apli
 
 ---
 
-## 📂 Estructura del proyecto
+##  Estructura del proyecto
 
 ```
 amigo-secreto/
@@ -42,7 +42,7 @@ amigo-secreto/
 
 ---
 
-## 🛠️ Tecnologías utilizadas
+##  Tecnologías utilizadas
 
 - **HTML5** → estructura semántica.  
 - **CSS3** → estilos y diseño responsivo.  
@@ -50,7 +50,7 @@ amigo-secreto/
 
 ---
 
-## ⚡ Uso paso a paso
+##  Uso paso a paso
 
 1. Escribe un nombre en el campo de texto.  
 2. Haz clic en **"Añadir"** → el nombre aparecerá en la lista.  
@@ -59,7 +59,7 @@ amigo-secreto/
 
 ---
 
-## 🐞 Posibles problemas y soluciones
+##  Posibles problemas y soluciones
 
 - **El botón "Sortear Amigo" no funciona**  
   → Asegúrate de haber agregado al menos un nombre en la lista.  
@@ -69,7 +69,7 @@ amigo-secreto/
 
 ---
 
-## 📸 Vista previa
+##  Vista previa
 
 ![Vista previa de la app](assets/captura.jpg)
 
