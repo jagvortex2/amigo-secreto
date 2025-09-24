@@ -77,7 +77,7 @@ amigo-secreto/
 
 ## 👨‍💻 Autor
 
-Desarrollado por **[Jhonatan Arce]** ✨  
+Desarrollado por **Jhonatan Arce.** ✨  
 Siéntete libre de usar, mejorar y compartir este proyecto.  
 
 ---
